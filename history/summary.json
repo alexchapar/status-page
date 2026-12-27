@@ -6,10 +6,10 @@
     "slug": "web-busy-light-demo",
     "status": "degraded",
     "uptime": "99.43%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "77.75%",
-    "uptimeMonth": "88.98%",
-    "uptimeYear": "96.71%",
+    "uptimeDay": "94.33%",
+    "uptimeWeek": "76.95%",
+    "uptimeMonth": "88.80%",
+    "uptimeYear": "96.70%",
     "time": 387,
     "timeDay": 381,
     "timeWeek": 364,
@@ -100,7 +100,7 @@
       "2026-12-24": 91,
       "2026-12-25": 296,
       "2026-12-26": 29,
-      "2026-12-27": 0
+      "2026-12-27": 82
     }
   },
   {
