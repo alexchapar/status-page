@@ -4,16 +4,16 @@
     "url": "https://workfromhome.capricehosting.com/",
     "icon": "https://workfromhome.capricehosting.com/favicon.ico",
     "slug": "web-busy-light-demo",
-    "status": "degraded",
-    "uptime": "99.43%",
-    "uptimeDay": "94.33%",
-    "uptimeWeek": "76.95%",
-    "uptimeMonth": "88.80%",
-    "uptimeYear": "96.70%",
+    "status": "up",
+    "uptime": "99.42%",
+    "uptimeDay": "90.68%",
+    "uptimeWeek": "76.42%",
+    "uptimeMonth": "88.68%",
+    "uptimeYear": "96.69%",
     "time": 387,
-    "timeDay": 381,
-    "timeWeek": 364,
-    "timeMonth": 371,
+    "timeDay": 310,
+    "timeWeek": 353,
+    "timeMonth": 367,
     "timeYear": 387,
     "dailyMinutesDown": {
       "2026-08-09": 34,
@@ -100,7 +100,7 @@
       "2026-12-24": 91,
       "2026-12-25": 296,
       "2026-12-26": 29,
-      "2026-12-27": 82
+      "2026-12-27": 134
     }
   },
   {
